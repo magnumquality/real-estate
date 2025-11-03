@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Magnum Quality</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="logo.png" alt="Magnum Quality Real Estate" class="logo">
+      </div>
+    </div>
+  </header>
+
+  <section class="admin">
+    <h2 class="section-title">إضافة مشروع جديد</h2>
+    <form id="addProjectForm">
+      <label>اسم المشروع</label>
+      <input type="text" id="projectName" required>
+
+      <label>الوصف</label>
+      <textarea id="projectDesc" required></textarea>
+
+      <label>رابط الصورة</label>
+      <input type="url" id="projectImg" required>
+
+      <button type="submit" class="btn btn-primary">إضافة المشروع</button>
+    </form>
+    <a href="index.html" class="btn btn-ghost" style="margin-top:20px;">العودة للرئيسية</a>
+  </section>
+
+  <footer class="site-footer">
+    <p class="footer-slogan">لوحة تحكم Magnum Quality</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
